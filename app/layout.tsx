@@ -32,7 +32,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
         >
           <Header />
           {/* <main className="pt-[100px]">{children}</main> */}
-          <main className="pt-[100px]"></main>
+          <main className="pt-[10px]"></main>
           <Footer />
         </div>
       </body>
